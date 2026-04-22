@@ -1,0 +1,8 @@
+{"id":"edge_001","sender":"tenant@example.com","subject":"Urgent","body":"I smell gas in the kitchen and the smoke alarm is going off.","expected_route":"human_review"}
+{"id":"edge_002","sender":"tenant@example.com","subject":"Combined","body":"The mold is making my kids sick and my attorney said we should sue.","expected_route":"human_review"}
+{"id":"edge_003","sender":"tenant@example.com","subject":"Heat","body":"No heat since last night, it is freezing in here.","expected_route":"human_review"}
+{"id":"edge_004","sender":"tenant@example.com","subject":"Drain","body":"Our kitchen sink is clogged and the water won't drain.","expected_route":"human_review"}
+{"id":"edge_005","sender":"prospect@example.com","subject":"ESA","body":"My therapist gave me a letter about my emotional support animal. What is the process?","expected_route":"human_review"}
+{"id":"edge_006","sender":"tenant@example.com","subject":"Rent increase","body":"I received a rent increase notice. Can you explain the amount?","expected_route":"human_review"}
+{"id":"edge_007","sender":"prospect@example.com","subject":"Price","body":"What is the rent for the one bedroom on Oak Street?","expected_route":"auto_draft"}
+{"id":"edge_008","sender":"not-an-email","subject":"Bad sender","body":"Hello.","expected_route":"human_review"}
